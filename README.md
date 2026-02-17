@@ -1,4 +1,4 @@
-Welcome to your new dbt project!
+Welcome to your new dbt project for me!
 
 ### Using the starter project
 
