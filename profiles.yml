@@ -1,0 +1,12 @@
+new_flight:
+  outputs:
+    dev:
+      dbname: dwh_flight
+      host: localhost
+      pass: mysecretpassword
+      port: 4001
+      schema: intermediate
+      threads: 4
+      type: postgres
+      user: postgres
+  target: dev
